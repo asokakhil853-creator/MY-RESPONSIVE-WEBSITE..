@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sociify - Responsive Social Media</title>
+    <!-- Boxicons for stylish icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h2 class="logo">Soci<span class="text-primary">ify</span></h2>
+            <div class="search-bar">
+                <i class='bx bx-search'></i>
+                <input type="search" placeholder="Search for creators, inspirations, and projects">
+            </div>
+            <div class="create">
+                <button class="btn btn-primary" for="create-post">Create</button>
+                <div class="profile-photo">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN SECTION -->
+    <main>
+        <div class="container">
+            <!-- LEFT -->
+            <div class="left">
+                <a class="profile">
+                    <div class="profile-photo">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Profile">
+                    </div>
+                    <div class="handle">
+                        <h4>Jane Doe</h4>
+                        <p class="text-muted">@janedoe</p>
+                    </div>
+                </a>
+
+                <!-- SIDEBAR -->
+                <div class="sidebar">
+                    <a class="menu-item active">
+                        <span><i class='bx bxs-home' ></i></span>
+                        <h3>Home</h3>
+                    </a>
+                    <a class="menu-item">
+                        <span><i class='bx bx-compass' ></i></span>
+                        <h3>Explore</h3>
+                    </a>
+                    <a class="menu-item" id="notifications">
+                        <span><i class='bx bx-bell'><small class="notification-count">9+</small></i></span>
+                        <h3>Notifications</h3>
+                    </a>
+                    <a class="menu-item">
+                        <span><i class='bx bx-envelope'><small class="notification-count">6</small></i></span>
+                        <h3>Messages</h3>
+                    </a>
+                    <a class="menu-item">
+                        <span><i class='bx bx-bookmark' ></i></span>
+                        <h3>Bookmarks</h3>
+                    </a>
+                    <a class="menu-item" id="theme">
+                        <span><i class='bx bx-palette' ></i></span>
+                        <h3>Theme</h3>
+                    </a>
+                    <a class="menu-item">
+                        <span><i class='bx bx-cog' ></i></span>
+                        <h3>Settings</h3>
+                    </a>
+                </div>
+                <!-- END OF SIDEBAR -->
+                <button class="btn btn-primary" for="create-post">Create Post</button>
+            </div>
+
+            <!-- MIDDLE -->
+            <div class="middle">
+                <!-- STORIES -->
+                <div class="stories">
+                    <div class="story">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=11" alt="Profile">
+                        </div>
+                        <p class="name">Your Story</p>
+                    </div>
+                    <div class="story">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="Profile">
+                        </div>
+                        <p class="name">Lilla James</p>
+                    </div>
+                    <div class="story">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=13" alt="Profile">
+                        </div>
+                        <p class="name">Winnie Hale</p>
+                    </div>
+                    <div class="story">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=14" alt="Profile">
+                        </div>
+                        <p class="name">Daniel Bale</p>
+                    </div>
+                </div>
+
+                <!-- CREATE POST -->
+                <form class="create-post">
+                    <div class="profile-photo">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Profile">
+                    </div>
+                    <input type="text" placeholder="What's on your mind, Jane?" id="create-post">
+                    <button type="submit" class="btn btn-primary">Post</button>
+                </form>
+
+                <!-- FEEDS -->
+                <div class="feeds">
+                    <!-- FEED 1 -->
+                    <div class="feed">
+                        <div class="head">
+                            <div class="user">
+                                <div class="profile-photo">
+                                    <img src="https://i.pravatar.cc/150?img=15" alt="Profile">
+                                </div>
+                                <div class="info">
+                                    <h3>Lana Rose</h3>
+                                    <small>Dubai, 15 Minutes Ago</small>
+                                </div>
+                            </div>
+                            <span class="edit">
+                                <i class='bx bx-dots-horizontal-rounded' ></i>
+                            </span>
+                        </div>
+                        <div class="photo">
+                            <img src="https://images.unsplash.com/photo-1549488344-c1fa86f52771?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Feed image">
+                        </div>
+                        <div class="action-buttons">
+                            <div class="interaction-buttons">
+                                <span><i class='bx bx-heart' ></i></span>
+                                <span><i class='bx bx-message-rounded-dots' ></i></span>
+                                <span><i class='bx bx-share-alt' ></i></span>
+                            </div>
+                            <div class="bookmark">
+                                <span><i class='bx bx-bookmark' ></i></span>
+                            </div>
+                        </div>
+                        <div class="liked-by">
+                            <span><img src="https://i.pravatar.cc/150?img=12" alt="Profile"></span>
+                            <span><img src="https://i.pravatar.cc/150?img=13" alt="Profile"></span>
+                            <span><img src="https://i.pravatar.cc/150?img=14" alt="Profile"></span>
+                            <p>Liked by <b>Ernest Achiever</b> and <b>2,323 others</b></p>
+                        </div>
+                        <div class="caption">
+                            <p><b>Lana Rose</b> Enjoying the beautiful vibes today! ✨ <span class="hash-tag">#lifestyle</span></p>
+                        </div>
+                        <div class="comments text-muted">
+                            View all 277 comments
+                        </div>
+                    </div>
+
+                    <!-- FEED 2 -->
+                    <div class="feed">
+                        <div class="head">
+                            <div class="user">
+                                <div class="profile-photo">
+                                    <img src="https://i.pravatar.cc/150?img=21" alt="Profile">
+                                </div>
+                                <div class="info">
+                                    <h3>John Doe</h3>
+                                    <small>New York, 2 Hours Ago</small>
+                                </div>
+                            </div>
+                            <span class="edit">
+                                <i class='bx bx-dots-horizontal-rounded' ></i>
+                            </span>
+                        </div>
+                        <div class="photo">
+                            <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Feed image">
+                        </div>
+                        <div class="action-buttons">
+                            <div class="interaction-buttons">
+                                <span><i class='bx bxs-heart' style="color:var(--color-danger);"></i></span>
+                                <span><i class='bx bx-message-rounded-dots' ></i></span>
+                                <span><i class='bx bx-share-alt' ></i></span>
+                            </div>
+                            <div class="bookmark">
+                                <span><i class='bx bx-bookmark' ></i></span>
+                            </div>
+                        </div>
+                        <div class="liked-by">
+                            <span><img src="https://i.pravatar.cc/150?img=10" alt="Profile"></span>
+                            <span><img src="https://i.pravatar.cc/150?img=11" alt="Profile"></span>
+                            <p>Liked by <b>Jane Doe</b> and <b>1,542 others</b></p>
+                        </div>
+                        <div class="caption">
+                            <p><b>John Doe</b> Exploring the massive cityscape! <span class="hash-tag">#city #exploration</span></p>
+                        </div>
+                        <div class="comments text-muted">
+                            View all 100 comments
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="right">
+                <div class="messages">
+                    <div class="heading">
+                        <h4>Messages</h4>
+                        <i class='bx bx-edit'></i>
+                    </div>
+                    <div class="search-bar">
+                        <i class='bx bx-search'></i>
+                        <input type="search" placeholder="Search messages" id="message-search">
+                    </div>
+                    <div class="category">
+                        <h6 class="active">Primary</h6>
+                        <h6>General</h6>
+                        <h6 class="message-requests">Requests(7)</h6>
+                    </div>
+                    <!-- MESSAGE -->
+                    <div class="message">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="Profile">
+                        </div>
+                        <div class="message-body">
+                            <h5>Edem Quist</h5>
+                            <p class="text-muted">Just woke up bruh</p>
+                        </div>
+                    </div>
+                    <div class="message">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=34" alt="Profile">
+                            <div class="active"></div>
+                        </div>
+                        <div class="message-body">
+                            <h5>Jane Doe</h5>
+                            <p class="text-bold">2 new messages</p>
+                        </div>
+                    </div>
+                    <div class="message">
+                        <div class="profile-photo">
+                            <img src="https://i.pravatar.cc/150?img=35" alt="Profile">
+                        </div>
+                        <div class="message-body">
+                            <h5>Daniella Jackson</h5>
+                            <p class="text-muted">lol u right</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FRIEND REQUESTS -->
+                <div class="friend-requests">
+                    <h4>Requests</h4>
+                    <div class="request">
+                        <div class="info">
+                            <div class="profile-photo">
+                                <img src="https://i.pravatar.cc/150?img=36" alt="Profile">
+                            </div>
+                            <div>
+                                <h5>Hajia Bintu</h5>
+                                <p class="text-muted">8 mutual friends</p>
+                            </div>
+                        </div>
+                        <div class="action">
+                            <button class="btn btn-primary">Accept</button>
+                            <button class="btn">Decline</button>
+                        </div>
+                    </div>
+                    <div class="request">
+                        <div class="info">
+                            <div class="profile-photo">
+                                <img src="https://i.pravatar.cc/150?img=37" alt="Profile">
+                            </div>
+                            <div>
+                                <h5>Jackeline Mensah</h5>
+                                <p class="text-muted">2 mutual friends</p>
+                            </div>
+                        </div>
+                        <div class="action">
+                            <button class="btn btn-primary">Accept</button>
+                            <button class="btn">Decline</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
